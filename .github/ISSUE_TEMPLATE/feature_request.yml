@@ -1,0 +1,28 @@
+name: "✨ Özellik İsteği / Feature Request"
+description: "Yeni bir özellik, iş akışı veya iyileştirme önerin / Suggest a new feature, workflow, or improvement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "İhtiyaç veya Problem / Problem Statement"
+      description: "Bu özellik hangi sorunu çözüyor? / What problem or use case does this address?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Önerilen Çözüm / Proposed Solution"
+      description: "Nasıl çalışmasını istersiniz? / How should it work?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Ek Bağlam (Opsiyonel / Optional)"
+      description: "Örnekler, bağlantılar veya ekran görüntüleri. / References, links, or screenshots."
+    validations:
+      required: false

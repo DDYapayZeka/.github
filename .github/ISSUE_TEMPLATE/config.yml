@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📺 DD:YZ YouTube Kanalı / Tutorials"
+    url: https://www.youtube.com/@derinedaliyoruzyapayzeka
+    about: "Kurulum rehberleri, iş akışları ve incelemeler. / Guides, workflows, and tutorials."
+  - name: "📧 Güvenlik veya Özel İletişim / Security & Private Contact"
+    url: mailto:divingdeep.ai.tr@gmail.com
+    about: "Güvenlik açıklarını herkese açık Issue yerine özel olarak bildirin. / Report security issues privately."

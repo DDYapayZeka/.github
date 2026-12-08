@@ -1,0 +1,40 @@
+name: "🐛 Hata Bildirimi / Bug Report"
+description: "Bir hatayı veya beklenmeyen davranışı bildirin / Report a bug or unexpected behavior"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Hata Açıklaması / Bug Description"
+      description: "Ne oldu ve ne olmasını bekliyordunuz? / What happened and what did you expect?"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Ortam ve Donanım / Environment & Hardware"
+      description: "İşletim sistemi, GPU/VRAM, Colab/ComfyUI veya araç sürümü. / OS, GPU/VRAM, or runtime version."
+      placeholder: "Örn: Windows 11, RTX 4070 12GB / Google Colab T4"
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: "Yeniden Oluşturma Adımları / Steps to Reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Hata Çıktısı / Logs (Opsiyonel / Optional)"
+      render: shell
+    validations:
+      required: false
